@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>坦克大战 - Tank Battle</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      background: #0a0a0a;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      font-family: 'Courier New', monospace;
+      overflow: hidden;
+      user-select: none;
+      -webkit-user-select: none;
+    }
+
+    .game-wrapper {
+      position: relative;
+      border: 3px solid #444;
+      border-radius: 8px;
+      box-shadow: 0 0 40px rgba(0, 200, 0, 0.15), 0 0 80px rgba(0, 0, 0, 0.5);
+    }
+
+    canvas {
+      display: block;
+      border-radius: 5px;
+      background: #111;
+    }
+
+    .info-bar {
+      position: absolute;
+      bottom: -36px;
+      left: 0;
+      right: 0;
+      display: flex;
+      justify-content: space-between;
+      color: #666;
+      font-size: 12px;
+      padding: 4px 10px;
+    }
+
+    .info-bar span { color: #4a4; }
+  </style>
+</head>
+<body>
+  <div class="game-wrapper">
+    <canvas id="game"></canvas>
+    <div class="info-bar">
+      <span>WASD/↑↓←→ 移动</span>
+      <span>空格/J 射击</span>
+      <span>P 暂停</span>
+    </div>
+  </div>
+  <script src="game.js"></script>
+</body>
+</html>
