@@ -943,6 +943,7 @@ class Game {
   }
 
   drawMap(ctx) {
+    if (!this.map || this.map.length === 0) return;
     for (let row = 0; row < GRID_H; row++) {
       for (let col = 0; col < GRID_W; col++) {
         const cell = this.map[row][col];
